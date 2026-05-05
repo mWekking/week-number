@@ -1,0 +1,15 @@
+[project]
+name = "week-number"
+version = "0.1.0"
+description = "macOS menu bar app showing the current ISO week number"
+requires-python = ">=3.11"
+dependencies = [
+    "rumps>=0.4.0",
+]
+
+[project.scripts]
+week-number = "week_number.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
